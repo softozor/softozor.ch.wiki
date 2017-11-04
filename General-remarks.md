@@ -1,2 +1,4 @@
-#CSS Styling
-We use [Compass](http://compass-style.org/help/) to generate our CSS sheets.
+# CSS Styling
+We use [Bourbon](http://bourbon.io) and [Sass](http://sass-lang.com/) to generate our CSS.
+
+Vendor prefixes are automatically generated with [autoprefixer](https://autoprefixer.github.io/) which we install as a plugin into the [brackets](https://github.com/mikaeljorhult/brackets-autoprefixer) IDE.
