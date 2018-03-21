@@ -17,7 +17,7 @@ Open a command line terminal and type `npm install lite-server`
 # making a new project
 create a folder that will contain your files, e.g. c:/webstuff/typescript
 
-Open up VSCode and open this folder.
+Open up VSCode and open this folder in it.
 
 ## making npm control this project
 use the following command (from the VSCode terminal): `npm init`
