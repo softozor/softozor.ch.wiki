@@ -20,10 +20,10 @@ create a folder that will contain your files, e.g. c:/webstuff/typescript
 Open up VSCode and open this folder.
 
 ## making npm control this project
-use the following command: `npm init`
+use the following command (from the VSCode terminal): `npm init`
 press enter for every question unless you know what you're doing.
 
-This creates a package.json file. Edit it and change the "scripts" part like so:
+This creates a package.json file. Edit it and add the "start" section to "scripts" part, it should look like so:
 `
 "scripts": {
   "test": "echo \"Error: no test specified\" && exit 1",
@@ -31,6 +31,13 @@ This creates a package.json file. Edit it and change the "scripts" part like so:
 }
 `
 
-now when you type `npm start` lite-server will be started.
+now when you type (from the VSCode terminal) `npm start` lite-server will be started.
+
+## making typescript also control this project
+
+run (from the VSCode terminal) `tsc --init`
+this creates a tsconfig.json file.
+
+now when you type `tsc` it will compile all ts files in the project.
 
 # git commands
